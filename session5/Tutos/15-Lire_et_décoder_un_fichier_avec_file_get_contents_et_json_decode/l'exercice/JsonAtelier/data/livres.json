@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "titre": "L'Étranger",
+    "auteur": "Albert Camus",
+    "categorie": "Roman",
+    "annee_publication": 2026,
+    "disponibilite": "disponible"
+  },
+  {
+    "id": 2,
+    "titre": "Le Petit Prince",
+    "auteur": "Antoine de Saint-Exupéry",
+    "categorie": "Roman",
+    "annee_publication": 1943,
+    "disponibilite": "Emprunté"
+  },
+  {
+    "id": 3,
+    "titre": "1984",
+    "auteur": "George Orwell",
+    "categorie": "Informatique",
+    "annee_publication": 1949,
+    "disponibilite": "disponible"
+  },
+  {
+    "id": 4,
+    "titre": "Clean Code",
+    "auteur": "Robert C. Martin",
+    "categorie": "Informatique",
+    "annee_publication": 2011,
+    "disponibilite": "Emprunté"
+  },
+  {
+    "id": 5,
+    "titre": "La Boîte à Merveilles",
+    "auteur": "Ahmed Sefrioui",
+    "categorie": "Roman",
+    "annee_publication": 2024,
+    "disponibilite": "disponible"
+  }
+]

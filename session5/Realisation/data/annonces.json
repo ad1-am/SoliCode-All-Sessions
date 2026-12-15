@@ -1,0 +1,48 @@
+
+
+[
+    {
+        "image":"images/photoCheval.png",
+        "Certification":"Certifié",
+        "titre":"Cheval Arabe Pur-Sang",
+        "race":" Charolais",
+        "age":"4 ans",
+        "price":12000,
+        "location":"📍 fés"
+        
+
+    },
+    {
+        "image":"images/Perroquet.png",
+        "Certification":"Non Certifié",
+        "titre":"Perroquet",
+        "race":" Perroquet gris du Gabon",
+        "age":"1 ans",
+        "price":1500,
+        "location":"📍 Tanger"
+        
+
+    },
+    {
+        "image":"images/Chien.png",
+        "Certification":"Non Certifié",
+        "titre":"Chien de Race",
+        "race":"Chien,Akita Inu Mâle",
+        "age":"3 ans",
+        "price":600,
+        "location":" 📍 oujda"
+        
+
+    },
+    {
+        "image":"images/Vache.png",
+        "Certification":"Certifié",
+        "titre":"Vache Haute Qualité",
+        "race":" Vache",
+        "age":"3 ans",
+        "price":1500,
+        "location":"📍 Rabat"
+        
+
+    }
+]

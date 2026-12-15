@@ -1,0 +1,20 @@
+[
+  {
+    "nom": "Dr. Amine",
+    "image": "images/drAmin.png",
+    "location": "Clinique Vétérinaire de fès",
+    "nombreDeVote": 14
+  },
+  {
+    "nom": "Dr. Ahmed",
+    "image": "images/drAhmed.png",
+    "location": "Clinique Vétérinaire de Marrakech",
+    "nombreDeVote": 20
+  },
+  {
+    "nom": "Dr. Manal",
+    "image": "images/drManal.png",
+    "location": "Clinique Vétérinaire de Tanger",
+    "nombreDeVote": 33
+  }
+]

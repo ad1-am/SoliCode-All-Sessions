@@ -1,0 +1,21 @@
+.bouton-principal { display: inline-block;
+     padding: 10px 20px;
+      color: white;
+       background: #2673e8;
+        border-radius: 8px;
+         font-size: 14px;
+          font-weight: 600;
+        text-align: center; }
+
+.pilule-filtre { display: inline-block; padding: 10px 16px; margin: 4px; color: #4b5563; background: white; border: 1px solid #e5e7eb; border-radius: 8px; }
+.pilule-filtre.actif { color: white; background: #111827; }
+.carte-article { overflow: hidden; background: white; border: 1px solid #e5e7eb; border-radius: 16px; margin-bottom: 24px;flex: 1; }
+.carte-contenu { padding: 20px; }
+.carte-contenu h3 { margin: 0; color: #111827; font-family: Georgia, serif; font-size: 20px; line-height: 1.4; }
+.carte-contenu p { margin: 12px 0; color: #6b7280; font-size: 14px; line-height: 1.7; }
+.carte-meta { margin-top: 20px; padding-top: 16px; color: #9ca3af; font-size: 12px; border-top: 1px solid #f3f4f6; }
+.etiquette-categorie { display: inline-block; margin: 16px 16px 0; padding: 6px 10px; font-size: 11px; font-weight: 700; background: #f0f6ff; border-radius: 99px; }
+.etiquette-categorie.bleu { color: #1c5bba; }
+.etiquette-categorie.rose { color: #db2777; background: #fdf2f8; }
+.etiquette-categorie.vert { color: #059669; background: #ecfdf5; }
+.bouton-secondaire { display: inline-block; padding: 10px 20px; color: #1f2937; background: white; border: 1px solid #e5e7eb; border-radius: 8px; font-size: 14px; font-weight: 600; text-align: center; }
