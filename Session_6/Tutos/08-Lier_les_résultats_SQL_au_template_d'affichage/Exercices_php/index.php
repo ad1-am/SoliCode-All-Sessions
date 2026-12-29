@@ -17,7 +17,7 @@ print_r($articles);
 //02-afficher les articles crée a partir de 2022
 $sql2='select *
 from articles 
-where date_creation>=2022;';
+where date_creation>="2022-01-01";';
 
 $stmt2=$pdo->query($sql2);
 $articles2=$stmt2->fetchAll();
