@@ -1,0 +1,59 @@
+.carts{
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.cart{
+    border: 1px solid ;
+    border-radius: 20px;
+    padding: 10px;
+    width: 40%;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+.titreStatut{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.dispo{
+    height: 30px;
+    width: 30;
+    background-color: green;
+    border-radius: 20px;
+}
+.nonDispo{
+    width: 30px;
+    height: 30px;
+    background-color: red;
+    border-radius: 20px;
+
+}
+.sousCart{
+    display: flex;
+    justify-content: space-between;
+
+}
+.Informatique{
+    background-color: aqua;
+    padding: 2px;
+    border-radius: 20px;
+    height: 20%;
+}
+.Roman{
+     background-color: rgb(255, 106, 0);
+    padding: 2px;
+    border-radius: 20px;
+    height: 20%;
+
+
+}
+.Science{
+    background-color: rgb(255, 0, 230);
+    padding: 2px;
+    border-radius: 20px;
+    height: 20%;
+
+}
